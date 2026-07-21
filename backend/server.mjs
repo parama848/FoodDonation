@@ -24,7 +24,7 @@ const server = http.createServer(app);
 // Socket.IO setup
 export const io = new Server(server, {
     cors: {
-        origin: "*",
+        origin: ["https://foodbridge-tau.vercel.app"],
         methods: [
             "GET",
             "POST",
