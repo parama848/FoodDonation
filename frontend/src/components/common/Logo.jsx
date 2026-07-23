@@ -7,7 +7,7 @@ export default function Logo({ to = "/" }) {
       <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#2563EB] text-white shadow-sm transition-transform group-hover:scale-105">
         <Utensils className="h-5 w-5" />
       </span>
-      <span className="text-lg font-semibold tracking-tight text-[#111827] dark:text-[#F8FAFC]">
+      <span className="hidden sm:block text-xl font-bold text-[#111827] dark:text-white">
         FoodBridge
       </span>
     </Link>
