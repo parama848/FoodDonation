@@ -147,8 +147,7 @@ export default function NotificationDrawer({
                                 hover:text-red-500
                                 dark:hover:bg-red-900/20
 
-                                opacity-100
-                                md:opacity-0
+                                
                                 md:group-hover:opacity-100
                                 transition-all
                               "
