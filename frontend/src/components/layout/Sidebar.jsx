@@ -1,5 +1,6 @@
 import { NavLink } from "react-router-dom";
 import {
+   Home,
   LayoutDashboard,
   PlusCircle,
   ListTodo,
@@ -89,6 +90,11 @@ import Logo from "../common/Logo";
 const menus = {
   donor: [
     {
+      to: "/",
+      label: "Home",
+      icon: Home,
+    },
+    {
       to: "/donor/dashboard",
       label: "Dashboard",
       icon: LayoutDashboard,
@@ -112,6 +118,11 @@ const menus = {
 
   foundation: [
     {
+      to: "/",
+      label: "Home",
+      icon: Home,
+    },
+    {
       to: "/foundation/dashboard",
       label: "Dashboard",
       icon: LayoutDashboard,
@@ -134,6 +145,11 @@ const menus = {
   ],
 
   admin: [
+    {
+      to: "/",
+      label: "Home",
+      icon: Home,
+    },
     {
       to: "/admin/dashboard",
       label: "Dashboard",
@@ -166,7 +182,6 @@ const menus = {
     },
   ],
 };
-
 
 export default function Sidebar({
   role,
